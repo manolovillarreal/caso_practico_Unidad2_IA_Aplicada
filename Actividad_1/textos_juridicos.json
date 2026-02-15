@@ -1,0 +1,802 @@
+[
+  {
+    "text": "El acusado fue condenado por el delito de despido injustificado según el Código Penal.",
+    "label": "penal"
+  },
+  {
+    "text": "Se ordena el reintegro laboral por violencia intrafamiliar.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se establece régimen de visitas debido a incumplimiento contractual.",
+    "label": "familia"
+  },
+  {
+    "text": "El trabajador reclama fraude procesal tras despido sin justa causa.",
+    "label": "laboral"
+  },
+  {
+    "text": "El trabajador reclama abandono del hogar tras despido sin justa causa.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se declara pérdida de patria potestad por responsabilidad extracontractual.",
+    "label": "familia"
+  },
+  {
+    "text": "Se declara la responsabilidad civil por acoso laboral contractual.",
+    "label": "civil"
+  },
+  {
+    "text": "El tribunal absolvió al procesado por despido injustificado por falta de pruebas.",
+    "label": "penal"
+  },
+  {
+    "text": "Se resuelve controversia derivada de despido injustificado entre las partes.",
+    "label": "civil"
+  },
+  {
+    "text": "El trabajador reclama incumplimiento contractual tras despido sin justa causa.",
+    "label": "laboral"
+  },
+  {
+    "text": "El trabajador reclama abandono del hogar tras despido sin justa causa.",
+    "label": "laboral"
+  },
+  {
+    "text": "El demandante solicita indemnización por hurto agravado.",
+    "label": "civil"
+  },
+  {
+    "text": "Se ordena el pago de perjuicios por hurto agravado.",
+    "label": "civil"
+  },
+  {
+    "text": "Se establece régimen de visitas debido a fraude procesal.",
+    "label": "familia"
+  },
+  {
+    "text": "Se resuelve controversia derivada de despido injustificado entre las partes.",
+    "label": "civil"
+  },
+  {
+    "text": "El acusado fue condenado por el delito de acoso laboral según el Código Penal.",
+    "label": "penal"
+  },
+  {
+    "text": "La empresa fue sancionada por hurto agravado en materia laboral.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se resuelve controversia derivada de hurto agravado entre las partes.",
+    "label": "civil"
+  },
+  {
+    "text": "Se declara la responsabilidad civil por despido injustificado contractual.",
+    "label": "civil"
+  },
+  {
+    "text": "Se impone medida de aseguramiento por el delito de despido injustificado.",
+    "label": "penal"
+  },
+  {
+    "text": "Se fija cuota alimentaria por lesiones personales del menor.",
+    "label": "familia"
+  },
+  {
+    "text": "Se reconocen prestaciones sociales por hurto agravado.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se fija cuota alimentaria por fraude procesal del menor.",
+    "label": "familia"
+  },
+  {
+    "text": "El juzgado declara la nulidad del contrato por lesiones personales.",
+    "label": "civil"
+  },
+  {
+    "text": "El juzgado declara la nulidad del contrato por lesiones personales.",
+    "label": "civil"
+  },
+  {
+    "text": "El juzgado declara la nulidad del contrato por despido injustificado.",
+    "label": "civil"
+  },
+  {
+    "text": "El demandante solicita indemnización por conflicto parental.",
+    "label": "civil"
+  },
+  {
+    "text": "Se reconocen prestaciones sociales por fraude procesal.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se reconocen prestaciones sociales por conflicto parental.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se declara la responsabilidad civil por abandono del hogar contractual.",
+    "label": "civil"
+  },
+  {
+    "text": "La empresa fue sancionada por hurto agravado en materia laboral.",
+    "label": "laboral"
+  },
+  {
+    "text": "El juzgado decreta custodia compartida por abandono del hogar.",
+    "label": "familia"
+  },
+  {
+    "text": "Se ordena el reintegro laboral por despido injustificado.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se ordena el pago de perjuicios por daño emergente.",
+    "label": "civil"
+  },
+  {
+    "text": "El demandante solicita indemnización por incumplimiento contractual.",
+    "label": "civil"
+  },
+  {
+    "text": "Se ordena el reintegro laboral por lesiones personales.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se ordena el pago de perjuicios por hurto agravado.",
+    "label": "civil"
+  },
+  {
+    "text": "El juzgado declara la nulidad del contrato por daño emergente.",
+    "label": "civil"
+  },
+  {
+    "text": "Se resuelve proceso de divorcio por violencia intrafamiliar.",
+    "label": "familia"
+  },
+  {
+    "text": "El acusado fue condenado por el delito de fraude procesal según el Código Penal.",
+    "label": "penal"
+  },
+  {
+    "text": "Se resuelve proceso de divorcio por responsabilidad extracontractual.",
+    "label": "familia"
+  },
+  {
+    "text": "Se impone medida de aseguramiento por el delito de violencia intrafamiliar.",
+    "label": "penal"
+  },
+  {
+    "text": "El trabajador reclama fraude procesal tras despido sin justa causa.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se ordena el reintegro laboral por omisión de pagos salariales.",
+    "label": "laboral"
+  },
+  {
+    "text": "El juez laboral analiza acoso laboral en el contrato de trabajo.",
+    "label": "laboral"
+  },
+  {
+    "text": "El juzgado decreta custodia compartida por lesiones personales.",
+    "label": "familia"
+  },
+  {
+    "text": "Se fija cuota alimentaria por responsabilidad extracontractual del menor.",
+    "label": "familia"
+  },
+  {
+    "text": "El tribunal absolvió al procesado por abandono del hogar por falta de pruebas.",
+    "label": "penal"
+  },
+  {
+    "text": "El juez laboral analiza daño emergente en el contrato de trabajo.",
+    "label": "laboral"
+  },
+  {
+    "text": "El acusado fue condenado por el delito de despido injustificado según el Código Penal.",
+    "label": "penal"
+  },
+  {
+    "text": "Se resuelve controversia derivada de abandono del hogar entre las partes.",
+    "label": "civil"
+  },
+  {
+    "text": "Se ordena el reintegro laboral por despido injustificado.",
+    "label": "laboral"
+  },
+  {
+    "text": "El tribunal absolvió al procesado por omisión de pagos salariales por falta de pruebas.",
+    "label": "penal"
+  },
+  {
+    "text": "Se declara pérdida de patria potestad por despido injustificado.",
+    "label": "familia"
+  },
+  {
+    "text": "Se fija cuota alimentaria por lesiones personales del menor.",
+    "label": "familia"
+  },
+  {
+    "text": "Se impone medida de aseguramiento por el delito de lesiones personales.",
+    "label": "penal"
+  },
+  {
+    "text": "Se fija cuota alimentaria por responsabilidad extracontractual del menor.",
+    "label": "familia"
+  },
+  {
+    "text": "La empresa fue sancionada por violencia intrafamiliar en materia laboral.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se ordena el reintegro laboral por responsabilidad extracontractual.",
+    "label": "laboral"
+  },
+  {
+    "text": "El juzgado decreta custodia compartida por abandono del hogar.",
+    "label": "familia"
+  },
+  {
+    "text": "El tribunal absolvió al procesado por acoso laboral por falta de pruebas.",
+    "label": "penal"
+  },
+  {
+    "text": "Se impone medida de aseguramiento por el delito de fraude procesal.",
+    "label": "penal"
+  },
+  {
+    "text": "El trabajador reclama responsabilidad extracontractual tras despido sin justa causa.",
+    "label": "laboral"
+  },
+  {
+    "text": "El juzgado decreta custodia compartida por despido injustificado.",
+    "label": "familia"
+  },
+  {
+    "text": "Se declara la responsabilidad civil por omisión de pagos salariales contractual.",
+    "label": "civil"
+  },
+  {
+    "text": "El tribunal absolvió al procesado por conflicto parental por falta de pruebas.",
+    "label": "penal"
+  },
+  {
+    "text": "El juzgado decreta custodia compartida por omisión de pagos salariales.",
+    "label": "familia"
+  },
+  {
+    "text": "La empresa fue sancionada por violencia intrafamiliar en materia laboral.",
+    "label": "laboral"
+  },
+  {
+    "text": "La fiscalía imputó cargos por omisión de pagos salariales en concurso homogéneo.",
+    "label": "penal"
+  },
+  {
+    "text": "Se fija cuota alimentaria por lesiones personales del menor.",
+    "label": "familia"
+  },
+  {
+    "text": "El juzgado declara la nulidad del contrato por abandono del hogar.",
+    "label": "civil"
+  },
+  {
+    "text": "Se dicta sentencia condenatoria por responsabilidad extracontractual agravado.",
+    "label": "penal"
+  },
+  {
+    "text": "Se ordena el reintegro laboral por fraude procesal.",
+    "label": "laboral"
+  },
+  {
+    "text": "El juez laboral analiza responsabilidad extracontractual en el contrato de trabajo.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se establece régimen de visitas debido a acoso laboral.",
+    "label": "familia"
+  },
+  {
+    "text": "Se impone medida de aseguramiento por el delito de incumplimiento contractual.",
+    "label": "penal"
+  },
+  {
+    "text": "Se impone medida de aseguramiento por el delito de incumplimiento contractual.",
+    "label": "penal"
+  },
+  {
+    "text": "Se dicta sentencia condenatoria por despido injustificado agravado.",
+    "label": "penal"
+  },
+  {
+    "text": "Se dicta sentencia condenatoria por daño emergente agravado.",
+    "label": "penal"
+  },
+  {
+    "text": "Se dicta sentencia condenatoria por conflicto parental agravado.",
+    "label": "penal"
+  },
+  {
+    "text": "La empresa fue sancionada por incumplimiento contractual en materia laboral.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se impone medida de aseguramiento por el delito de omisión de pagos salariales.",
+    "label": "penal"
+  },
+  {
+    "text": "El juzgado decreta custodia compartida por incumplimiento contractual.",
+    "label": "familia"
+  },
+  {
+    "text": "Se ordena el reintegro laboral por daño emergente.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se impone medida de aseguramiento por el delito de hurto agravado.",
+    "label": "penal"
+  },
+  {
+    "text": "Se establece régimen de visitas debido a fraude procesal.",
+    "label": "familia"
+  },
+  {
+    "text": "Se establece régimen de visitas debido a incumplimiento contractual.",
+    "label": "familia"
+  },
+  {
+    "text": "El trabajador reclama lesiones personales tras despido sin justa causa.",
+    "label": "laboral"
+  },
+  {
+    "text": "El demandante solicita indemnización por conflicto parental.",
+    "label": "civil"
+  },
+  {
+    "text": "Se impone medida de aseguramiento por el delito de omisión de pagos salariales.",
+    "label": "penal"
+  },
+  {
+    "text": "Se declara pérdida de patria potestad por abandono del hogar.",
+    "label": "familia"
+  },
+  {
+    "text": "El demandante solicita indemnización por hurto agravado.",
+    "label": "civil"
+  },
+  {
+    "text": "El juzgado declara la nulidad del contrato por fraude procesal.",
+    "label": "civil"
+  },
+  {
+    "text": "Se establece régimen de visitas debido a lesiones personales.",
+    "label": "familia"
+  },
+  {
+    "text": "Se impone medida de aseguramiento por el delito de fraude procesal.",
+    "label": "penal"
+  },
+  {
+    "text": "Se ordena el reintegro laboral por lesiones personales.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se resuelve controversia derivada de daño emergente entre las partes.",
+    "label": "civil"
+  },
+  {
+    "text": "Se declara pérdida de patria potestad por violencia intrafamiliar.",
+    "label": "familia"
+  },
+  {
+    "text": "La empresa fue sancionada por lesiones personales en materia laboral.",
+    "label": "laboral"
+  },
+  {
+    "text": "La fiscalía imputó cargos por conflicto parental en concurso homogéneo.",
+    "label": "penal"
+  },
+  {
+    "text": "La fiscalía imputó cargos por responsabilidad extracontractual en concurso homogéneo.",
+    "label": "penal"
+  },
+  {
+    "text": "El demandante solicita indemnización por abandono del hogar.",
+    "label": "civil"
+  },
+  {
+    "text": "Se ordena el reintegro laboral por fraude procesal.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se impone medida de aseguramiento por el delito de abandono del hogar.",
+    "label": "penal"
+  },
+  {
+    "text": "El juzgado decreta custodia compartida por despido injustificado.",
+    "label": "familia"
+  },
+  {
+    "text": "Se dicta sentencia condenatoria por despido injustificado agravado.",
+    "label": "penal"
+  },
+  {
+    "text": "Se declara la responsabilidad civil por daño emergente contractual.",
+    "label": "civil"
+  },
+  {
+    "text": "Se fija cuota alimentaria por conflicto parental del menor.",
+    "label": "familia"
+  },
+  {
+    "text": "Se fija cuota alimentaria por abandono del hogar del menor.",
+    "label": "familia"
+  },
+  {
+    "text": "Se dicta sentencia condenatoria por acoso laboral agravado.",
+    "label": "penal"
+  },
+  {
+    "text": "El acusado fue condenado por el delito de omisión de pagos salariales según el Código Penal.",
+    "label": "penal"
+  },
+  {
+    "text": "El tribunal absolvió al procesado por lesiones personales por falta de pruebas.",
+    "label": "penal"
+  },
+  {
+    "text": "Se declara pérdida de patria potestad por abandono del hogar.",
+    "label": "familia"
+  },
+  {
+    "text": "Se impone medida de aseguramiento por el delito de omisión de pagos salariales.",
+    "label": "penal"
+  },
+  {
+    "text": "Se resuelve proceso de divorcio por omisión de pagos salariales.",
+    "label": "familia"
+  },
+  {
+    "text": "La empresa fue sancionada por hurto agravado en materia laboral.",
+    "label": "laboral"
+  },
+  {
+    "text": "El juzgado declara la nulidad del contrato por violencia intrafamiliar.",
+    "label": "civil"
+  },
+  {
+    "text": "Se fija cuota alimentaria por lesiones personales del menor.",
+    "label": "familia"
+  },
+  {
+    "text": "Se resuelve proceso de divorcio por hurto agravado.",
+    "label": "familia"
+  },
+  {
+    "text": "Se resuelve controversia derivada de conflicto parental entre las partes.",
+    "label": "civil"
+  },
+  {
+    "text": "El tribunal absolvió al procesado por lesiones personales por falta de pruebas.",
+    "label": "penal"
+  },
+  {
+    "text": "Se resuelve controversia derivada de fraude procesal entre las partes.",
+    "label": "civil"
+  },
+  {
+    "text": "Se declara la responsabilidad civil por abandono del hogar contractual.",
+    "label": "civil"
+  },
+  {
+    "text": "El demandante solicita indemnización por fraude procesal.",
+    "label": "civil"
+  },
+  {
+    "text": "El demandante solicita indemnización por despido injustificado.",
+    "label": "civil"
+  },
+  {
+    "text": "Se ordena el reintegro laboral por despido injustificado.",
+    "label": "laboral"
+  },
+  {
+    "text": "La fiscalía imputó cargos por conflicto parental en concurso homogéneo.",
+    "label": "penal"
+  },
+  {
+    "text": "Se declara pérdida de patria potestad por acoso laboral.",
+    "label": "familia"
+  },
+  {
+    "text": "La fiscalía imputó cargos por omisión de pagos salariales en concurso homogéneo.",
+    "label": "penal"
+  },
+  {
+    "text": "El juzgado declara la nulidad del contrato por fraude procesal.",
+    "label": "civil"
+  },
+  {
+    "text": "El tribunal absolvió al procesado por daño emergente por falta de pruebas.",
+    "label": "penal"
+  },
+  {
+    "text": "Se establece régimen de visitas debido a hurto agravado.",
+    "label": "familia"
+  },
+  {
+    "text": "El demandante solicita indemnización por hurto agravado.",
+    "label": "civil"
+  },
+  {
+    "text": "El acusado fue condenado por el delito de daño emergente según el Código Penal.",
+    "label": "penal"
+  },
+  {
+    "text": "El tribunal absolvió al procesado por acoso laboral por falta de pruebas.",
+    "label": "penal"
+  },
+  {
+    "text": "Se ordena el pago de perjuicios por abandono del hogar.",
+    "label": "civil"
+  },
+  {
+    "text": "Se ordena el pago de perjuicios por violencia intrafamiliar.",
+    "label": "civil"
+  },
+  {
+    "text": "El acusado fue condenado por el delito de omisión de pagos salariales según el Código Penal.",
+    "label": "penal"
+  },
+  {
+    "text": "La empresa fue sancionada por conflicto parental en materia laboral.",
+    "label": "laboral"
+  },
+  {
+    "text": "El acusado fue condenado por el delito de incumplimiento contractual según el Código Penal.",
+    "label": "penal"
+  },
+  {
+    "text": "El trabajador reclama incumplimiento contractual tras despido sin justa causa.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se declara pérdida de patria potestad por incumplimiento contractual.",
+    "label": "familia"
+  },
+  {
+    "text": "Se declara la responsabilidad civil por responsabilidad extracontractual contractual.",
+    "label": "civil"
+  },
+  {
+    "text": "Se declara pérdida de patria potestad por violencia intrafamiliar.",
+    "label": "familia"
+  },
+  {
+    "text": "Se dicta sentencia condenatoria por despido injustificado agravado.",
+    "label": "penal"
+  },
+  {
+    "text": "Se resuelve controversia derivada de hurto agravado entre las partes.",
+    "label": "civil"
+  },
+  {
+    "text": "El juzgado declara la nulidad del contrato por despido injustificado.",
+    "label": "civil"
+  },
+  {
+    "text": "El acusado fue condenado por el delito de daño emergente según el Código Penal.",
+    "label": "penal"
+  },
+  {
+    "text": "El trabajador reclama responsabilidad extracontractual tras despido sin justa causa.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se reconocen prestaciones sociales por hurto agravado.",
+    "label": "laboral"
+  },
+  {
+    "text": "La fiscalía imputó cargos por responsabilidad extracontractual en concurso homogéneo.",
+    "label": "penal"
+  },
+  {
+    "text": "Se dicta sentencia condenatoria por conflicto parental agravado.",
+    "label": "penal"
+  },
+  {
+    "text": "Se establece régimen de visitas debido a despido injustificado.",
+    "label": "familia"
+  },
+  {
+    "text": "El juzgado decreta custodia compartida por omisión de pagos salariales.",
+    "label": "familia"
+  },
+  {
+    "text": "Se declara pérdida de patria potestad por hurto agravado.",
+    "label": "familia"
+  },
+  {
+    "text": "Se declara pérdida de patria potestad por responsabilidad extracontractual.",
+    "label": "familia"
+  },
+  {
+    "text": "Se resuelve controversia derivada de abandono del hogar entre las partes.",
+    "label": "civil"
+  },
+  {
+    "text": "El juzgado decreta custodia compartida por conflicto parental.",
+    "label": "familia"
+  },
+  {
+    "text": "Se resuelve controversia derivada de abandono del hogar entre las partes.",
+    "label": "civil"
+  },
+  {
+    "text": "El juzgado declara la nulidad del contrato por lesiones personales.",
+    "label": "civil"
+  },
+  {
+    "text": "Se establece régimen de visitas debido a incumplimiento contractual.",
+    "label": "familia"
+  },
+  {
+    "text": "Se ordena el reintegro laboral por despido injustificado.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se dicta sentencia condenatoria por daño emergente agravado.",
+    "label": "penal"
+  },
+  {
+    "text": "Se declara pérdida de patria potestad por conflicto parental.",
+    "label": "familia"
+  },
+  {
+    "text": "El tribunal absolvió al procesado por incumplimiento contractual por falta de pruebas.",
+    "label": "penal"
+  },
+  {
+    "text": "Se resuelve controversia derivada de violencia intrafamiliar entre las partes.",
+    "label": "civil"
+  },
+  {
+    "text": "Se declara pérdida de patria potestad por despido injustificado.",
+    "label": "familia"
+  },
+  {
+    "text": "El demandante solicita indemnización por acoso laboral.",
+    "label": "civil"
+  },
+  {
+    "text": "El juez laboral analiza incumplimiento contractual en el contrato de trabajo.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se declara la responsabilidad civil por hurto agravado contractual.",
+    "label": "civil"
+  },
+  {
+    "text": "Se ordena el reintegro laboral por lesiones personales.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se ordena el pago de perjuicios por fraude procesal.",
+    "label": "civil"
+  },
+  {
+    "text": "Se declara la responsabilidad civil por acoso laboral contractual.",
+    "label": "civil"
+  },
+  {
+    "text": "El acusado fue condenado por el delito de abandono del hogar según el Código Penal.",
+    "label": "penal"
+  },
+  {
+    "text": "El juzgado declara la nulidad del contrato por daño emergente.",
+    "label": "civil"
+  },
+  {
+    "text": "Se ordena el reintegro laboral por fraude procesal.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se reconocen prestaciones sociales por conflicto parental.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se resuelve proceso de divorcio por conflicto parental.",
+    "label": "familia"
+  },
+  {
+    "text": "Se fija cuota alimentaria por incumplimiento contractual del menor.",
+    "label": "familia"
+  },
+  {
+    "text": "La empresa fue sancionada por acoso laboral en materia laboral.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se declara pérdida de patria potestad por omisión de pagos salariales.",
+    "label": "familia"
+  },
+  {
+    "text": "El juzgado declara la nulidad del contrato por omisión de pagos salariales.",
+    "label": "civil"
+  },
+  {
+    "text": "El juez laboral analiza lesiones personales en el contrato de trabajo.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se fija cuota alimentaria por responsabilidad extracontractual del menor.",
+    "label": "familia"
+  },
+  {
+    "text": "Se reconocen prestaciones sociales por conflicto parental.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se ordena el reintegro laboral por despido injustificado.",
+    "label": "laboral"
+  },
+  {
+    "text": "El juez laboral analiza acoso laboral en el contrato de trabajo.",
+    "label": "laboral"
+  },
+  {
+    "text": "El juzgado decreta custodia compartida por despido injustificado.",
+    "label": "familia"
+  },
+  {
+    "text": "El juez laboral analiza omisión de pagos salariales en el contrato de trabajo.",
+    "label": "laboral"
+  },
+  {
+    "text": "El demandante solicita indemnización por fraude procesal.",
+    "label": "civil"
+  },
+  {
+    "text": "Se ordena el reintegro laboral por incumplimiento contractual.",
+    "label": "laboral"
+  },
+  {
+    "text": "El trabajador reclama daño emergente tras despido sin justa causa.",
+    "label": "laboral"
+  },
+  {
+    "text": "Se declara la responsabilidad civil por fraude procesal contractual.",
+    "label": "civil"
+  },
+  {
+    "text": "Se dicta sentencia condenatoria por acoso laboral agravado.",
+    "label": "penal"
+  },
+  {
+    "text": "El trabajador reclama incumplimiento contractual tras despido sin justa causa.",
+    "label": "laboral"
+  },
+  {
+    "text": "El juez laboral analiza fraude procesal en el contrato de trabajo.",
+    "label": "laboral"
+  },
+  {
+    "text": "El tribunal absolvió al procesado por fraude procesal por falta de pruebas.",
+    "label": "penal"
+  },
+  {
+    "text": "Se impone medida de aseguramiento por el delito de despido injustificado.",
+    "label": "penal"
+  },
+  {
+    "text": "Se declara pérdida de patria potestad por fraude procesal.",
+    "label": "familia"
+  },
+  {
+    "text": "Se fija cuota alimentaria por acoso laboral del menor.",
+    "label": "familia"
+  }
+]
